@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #081225;
+  color: white;
+}
+
+.dashboard {
+  padding: 25px;
+}
+
+/* ------------------- */
+/* Topbar */
+/* ------------------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topbar h1 {
+  font-size: 30px;
+}
+
+.clear-btn {
+  background: #ff4757;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.clear-btn:hover {
+  opacity: 0.9;
+}
+
+/* ------------------- */
+/* Stats */
+/* ------------------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: #15233a;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* ------------------- */
+/* Logs */
+/* ------------------- */
+.alerts-box {
+  background: #15233a;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.alerts-box h2 {
+  margin-bottom: 18px;
+}
+
+.alert-card {
+  background: #22314f;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  border-left: 6px solid #999;
+}
+
+.alert-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.alert-head h3 {
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+/* ------------------- */
+/* Severity Colors */
+/* ------------------- */
+.alert-card.medium {
+  border-left-color: orange;
+}
+
+.alert-card.high {
+  border-left-color: #ff4d4d;
+}
+
+.alert-card.critical {
+  border-left-color: red;
+}
+
+.alert-card.low {
+  border-left-color: #2ed573;
+}
+
+/* ------------------- */
+/* Buttons */
+/* ------------------- */
+.delete-btn {
+  background: #ff4757;
+  border: none;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+
+/* ------------------- */
+/* Text */
+/* ------------------- */
+.alert-card p {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+.alert-card small {
+  display: block;
+  margin-top: 10px;
+  color: #cbd5e1;
+}
+
+/* ------------------- */
+/* Responsive */
+/* ------------------- */
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .topbar h1 {
+    font-size: 24px;
+  }
+}
