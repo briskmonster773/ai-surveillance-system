@@ -26,6 +26,7 @@ Inspired by modern AI surveillance architectures and object detection workflows.
 
 ## Programming Language
 - Python
+- JavaScript
 
 ## AI / Deep Learning
 - YOLOv8
